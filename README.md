@@ -12,13 +12,9 @@
 
 ## 截图
 
-| 上传 | 历史 |
-|:---:|:---:|
-| ![上传](screenshots/1-upload.png) | ![历史](screenshots/2-history.png) |
-
-| 音源 | 关于 |
-|:---:|:---:|
-| ![音源](screenshots/3-catalog.png) | ![关于](screenshots/4-about.png) |
+| 上传 | 历史 | 音源 |
+|:---:|:---:|:---:|
+| ![上传](screenshots/1-upload.png) | ![历史](screenshots/2-history.png) | ![音源](screenshots/3-catalog.png) |
 
 
 ## 功能
