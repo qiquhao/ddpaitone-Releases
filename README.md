@@ -10,6 +10,18 @@
 - 支持：Android 8.0 及以上
 - 包名：`com.qiquhao.ddpaitone`
 
+## 截图
+
+| 上传 | 历史 |
+|:---:|:---:|
+| ![上传](screenshots/1-upload.png) | ![历史](screenshots/2-history.png) |
+
+| 音源 | 关于 |
+|:---:|:---:|
+| ![音源](screenshots/3-catalog.png) | ![关于](screenshots/4-about.png) |
+
+![二维码放大](screenshots/5-qr-zoom.png)
+
 ## 功能
 
 - 自动连接记录仪：手机连上盯盯拍热点后，APP 自动识别并连接（无需固定 WiFi 名）
