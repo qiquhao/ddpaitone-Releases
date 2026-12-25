@@ -6,7 +6,7 @@
 
 最新版本见 [Releases](../../releases) 或直接下载仓库里的 [ddpaitone.apk](ddpaitone.apk)。
 
-- 版本：v1.11（versionCode 12）
+- 版本：v1.12（versionCode 13）
 - 支持：Android 8.0 及以上
 - 包名：`com.qiquhao.ddpaitone`
 
