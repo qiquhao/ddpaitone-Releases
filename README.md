@@ -20,7 +20,6 @@
 |:---:|:---:|
 | ![音源](screenshots/3-catalog.png) | ![关于](screenshots/4-about.png) |
 
-![二维码放大](screenshots/5-qr-zoom.png)
 
 ## 功能
 
